@@ -11,6 +11,7 @@ export { DashboardScreen } from './screens/DashboardScreen';
 export { permissionManager } from './utils/permissions';
 export { storageManager } from './utils/storage';
 export { onboardingManager } from './utils/onboarding';
+export { healthKitManager } from './utils/healthkit';
 
 // Constants
 export * from './constants/theme';
